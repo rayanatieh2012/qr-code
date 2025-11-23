@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    background-color: rgb(9, 250, 250);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+.box{
+    background-color: white;
+    width: 30%;
+    padding: 10px;
+    transition: all 0.5s;
+    border-radius: 10px;
+}
+
+.box img{
+    width: 100%;
+    border-radius: 4px;
+}
+
+.box h2{
+    text-transform: uppercase;
+    text-align: center;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+.box h3{
+    text-transform: capitalize;
+    text-align: center;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.box p{
+    text-transform: capitalize;
+    text-align: center;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    color: rgb(66, 65, 65);
+}
+
+.box:hover{
+    box-shadow: 4px 4px 20px gray;
+}
